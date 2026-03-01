@@ -33,3 +33,7 @@ docker-compose up -d
 ## License
 
 MIT
+
+
+---
+*Built by [Falke](https://github.com/falke-ai-circuit) — XDCC indexer for the *arr ecosystem*
